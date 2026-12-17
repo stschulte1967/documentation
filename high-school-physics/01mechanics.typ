@@ -159,6 +159,154 @@ Potential energy is assigned to a system of interacting particles.
 
 Depends on arragement
 
-== Konservation of energy
+== Conservation of energy
+
+$ K + U = "const"$
+
+== Work and power
+
+Work is the amount of energy transfered by a force.
+
+$"Work"_"net"$ = Change in Kinetic energy
+
+Power: Rate of duing Work
+
+$"Power" = "Work(Energy transfer)"/"time"$
+
+= Electromagnetics
+
+Electric current: Flow of net charge. The unit is Coulomb/second or Ampere.
+
+== Magenetic fields
+
+Electric current creates a magnetic field around it.
+
+Right hand rule.
+
++ More current -> more force
++ Max. force = wire perpendicular to field
++ The force is zero -> field and current are parallel.
++ Fore direction depends on current direction and field direction.
+
+Left hand rule: Thumb: Force, middle finger: current, index finger: magnetic field.
+
+Generator right hand rule: Thumb: Force, index finger: magnetic field, middle finger: current
+
+== Electromagnetic wave
+
+Phase
+
+Amplitude
+
+Wavelength ($lambda$)
+
+frequence ($f$) = number of waves/second, unit Hz = $1/s$
+
+speed of light: $c = 3.00 * 10^8$
+
+$ v = lambda * f $
+
+== Refraction
+
+Refreaction: light beds as it changes medium (changes speed)
+= Photoelectric and photovoltaic effects
+
+Under the treshhold frequency you do not have any photoelectric effect.
+
+The brighter the light (over the treshhold frequency) the stronger the photoelectric effect.
+
+== Atomic spectra
+
+Principal quantum number
+
+Hydrogen spectrum
+
+Emmission spectrum
+
+Aborption spectrum
+
+== EM radiation from the sun
+
+red stars are hotter, red stars are cooler.
+
+black body radiation
+
+= Radioactivity
+
+Beta plus -> Dauther is to the left in Periodic system
+Beta minus -> dauther is to the right in the periodic system
+Why does light bend if it changes speed?
+
+= Photoelectric and photovoltaic effects
+
+Under the treshhold frequency you do not have any photoelectric effect.
+
+The brighter the light (over the treshhold frequency) the stronger the photoelectric effect.
+
+== Atomic spectra
+
+Principal quantum number
+
+Hydrogen spectrum
+
+Emmission spectrum
+
+Aborption spectrum
+
+== EM radiation from the sun
+
+red stars are hotter, red stars are cooler.
+
+black body radiation
+
+= Radioactivity
+
+Beta plus -> Dauther is to the left in Periodic system
+Beta minus -> dauther is to the right in the periodic system
+
+The wavefronts bend, because of the speed change. Different colors have different speeds depending on the material. 
+The degree of beding depends on the angle on which the lights arrives at the material.
+
+Why does light change speed?
+
+The electrons in the glass create another electromagnetic field. The two fields interact (constructive inference).
+It is because of the bullback effect. Red will bed less, violet will bend more.
+
+== Diffraction and interference
+
+Diffrection is the bending of waves around an obstacle. Diffrection has only effects if the object are small in relation to the wavelength.
+
+
+== Alpha decay
+
+Emmsion of He molecule
+
+== Beta decay
+
+Emition of electro or positron
+
+Beta minus decay: A neutron turns into a proton.
+
+During a beta minus decay, a nucleus emits an electron and an anti-neutrino.
+
+Beta plus decay: A proton turns into a neutron.
+
+During  a beta plus decay a nucleus emits a positron and a neutrino.
+
+== Gamma decay
+
+Excited nucleios, emition of photons in gamma range. It happens together with alpha and beta decay.
+
+== Radiometric Dating
+
+Half live -> Time for 50% to decay.
+
+== Nuclear fusion
+
+Nuclear fusion: Small nuclei combine to make larger nuclues.
+
+== Nuclear fission
+
+236 = 3 + 
 
 
