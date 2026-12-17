@@ -96,4 +96,20 @@ $ F = -k delta x $
 
 == Friction
 
-Static friction $F_(f,s) = mu_s F_n$, kinetic friction $F_(f,s) = mu_k F_n$
+Static friction $F_(f,s) = mu_s F_n$, kinetic friction $F_(f,k) = mu_k F_n$
+
+== Motion as function of time
+
+$ dv(v_y, t) = g - b/m v $
+
+$v_"ter" = (m g) / b $
+
+$ v_y = v_"ter" ( 1 - e^(-b/m t)) $
+
+$ a_y(t) = -dv((v_"ter" - v_"ter" e^(-b/m) t), t) $
+
+$ a_y(t) = g e^(-b/m t) $
+
+= Circular Motion
+
+$ a_c = sum(arrow(F)_"rad")/m $
