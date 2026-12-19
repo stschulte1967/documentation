@@ -112,4 +112,4 @@ $ a_y(t) = g e^(-b/m t) $
 
 = Circular Motion
 
-$ a_c = sum(arrow(F)_"rad")/m $
+$ a_c = sum(arrow(F)_"rad")/m = v^2/r$
